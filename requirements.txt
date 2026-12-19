@@ -1,0 +1,4 @@
+sqlalchemy
+duckdb
+duckdb_engine
+pandas
